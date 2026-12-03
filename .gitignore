@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+govcon-audit/
+govcon-audit-sample/
+.cache/

@@ -1,0 +1,10 @@
+{
+  "name": "open-govcon-recompete-audit",
+  "version": "1.0.0",
+  "description": "Free US federal recompete audit. Ranks the prime contracts ending 2026 to 2028 by NAICS code, agency and incumbent, flags the ones with no option years left, and writes a BD ready report and a ranked CSV with the USAspending award on every row.",
+  "author": { "name": "SpecStream", "url": "https://specstream.ai" },
+  "homepage": "https://specstream.ai/tools/expiring-contract-lookup",
+  "repository": "https://github.com/Specstreamai/open-govcon-recompete-audit",
+  "license": "MIT",
+  "keywords": ["govcon", "federal-contracts", "usaspending", "sam-gov", "recompete", "capture", "business-development", "naics"]
+}
